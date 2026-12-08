@@ -22,6 +22,14 @@ Visa Bulletin Analysis Project  examines  U.S. family-sponsored Visa Bulletin da
 - `notebooks/` - Data extraction, preparation, statistical analysis, and predictive modeling.
 - `outputs/` - Saved experimental results.
 
+## Experimental Outputs
+
+The prepared datasets and CSV files generated throughout the analysis are available in the `data/processed/` folder.
+
+Figures generated for Question 1 are available in the `outputs/` folder. Other experimental results, including statistical tests, classification reports, and confusion matrices, can be found in their corresponding Jupyter Notebooks.
+
+The final report includes the main experimental results, tables, figures, and findings for all three research questions.
+
 ## Data Preparation
 The main datasets were extracted, cleaned, and prepared using the following notebooks:
 
